@@ -42,13 +42,21 @@ export function HeroSection({ applyHref }: HeroSectionProps) {
             Worldwide Visa Consulting
           </h1>
           <p className="mt-4 max-w-3xl text-xl font-semibold text-black md:text-2xl">
-            Smart Guidance for a Successful Visa Journey
+           EUROPEAN RECYCLED SCRAP FOR SALE – PAKISTAN & SOUTH ASIAN MARKETS
+          </p>
+           <p className="mt-4 max-w-3xl text-xl font-semibold text-black md:text-2xl">
+           We are offering premium-quality European recycled scrap materials, sourced from Europe and processed through European recycling standards.
+Our materials offer quality standards that differ from commonly available local scrap in Pakistan and other South Asian markets.
           </p>
           <ul className="mt-6 space-y-2 text-base font-medium text-black md:text-lg">
             {[
-              "Expert Legal Support",
-              "Meeting Your Unique Visa Needs",
-              "Tailored Immigration Solutions",
+              "Copper Scrap",
+              "Iron Scrap",
+              "Aluminium Scrap",
+              "Used Batteries",
+              "Used Tyres",
+              "Fridge Compressors",
+              "Various Other European Recycled Scrap Materials",
             ].map((item) => (
               <li key={item} className="flex items-start gap-2">
                 <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-emerald-600 text-white shadow-sm ring-2 ring-emerald-600/20">
