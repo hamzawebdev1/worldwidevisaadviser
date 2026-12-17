@@ -50,6 +50,9 @@ Our materials offer quality standards that differ from commonly available local 
           </p>
           <ul className="mt-6 space-y-2 text-base font-medium text-black md:text-lg">
             {[
+              "Expert Legal Support",
+              "Meeting Your Unique Visa Needs",
+              "Tailored Immigration Solution",
               "Copper Scrap",
               "Iron Scrap",
               "Aluminium Scrap",
